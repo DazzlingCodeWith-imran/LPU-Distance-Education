@@ -1,0 +1,114 @@
+/* Premium Navbar Structure */
+.premium-navbar {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03) !important;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    transition: all 0.3s ease;
+}
+
+.navbar-logo {
+    height: 52px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+.navbar-logo:hover {
+    transform: scale(1.02);
+}
+
+/* Premium Links & Smooth Underline Animation */
+.custom-link {
+    position: relative;
+    text-decoration: none;
+    color: #333333 !important;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 16px !important;
+    transition: color 0.3s ease;
+}
+
+.custom-link::after {
+    content: "";
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 2px;
+    height: 2px;
+    background: #007d8a;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.custom-link:hover {
+    color: #007d8a !important;
+}
+
+.custom-link:hover::after {
+    transform: scaleX(1);
+}
+
+/* Active Menu State */
+.custom-link.active-link {
+    color: #007d8a !important;
+    font-weight: 600;
+}
+
+.custom-link.active-link::after {
+    transform: scaleX(1);
+}
+
+/* Premium Apply Now Button */
+.premium-btn {
+    background: #FF6F00 !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(255, 111, 0, 0.2) !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+.premium-btn:hover {
+    background: #e66400 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 111, 0, 0.35) !important;
+}
+
+.premium-btn:active {
+    transform: translateY(0);
+}
+
+/* Social Media Icons & Hover Effects */
+.social-icon {
+    color: #757575;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.social-icon:hover {
+    transform: translateY(-3px);
+}
+
+.social-icon.fb:hover { color: #1877F2; }
+.social-icon.ig:hover { color: #E1306C; }
+.social-icon.li:hover { color: #0077B5; }
+.social-icon.yt:hover { color: #FF0000; }
+
+/* Mobile View Tweaks */
+@media (max-width: 1199.98px) {
+    .custom-link::after {
+        display: none; /* Mobile par underline skip karke padding block effect */
+    }
+    .custom-link:hover {
+        background-color: #f8f9fa;
+        border-radius: 6px;
+        padding-left: 20px !important;
+    }
+    .social-wrapper {
+        padding-top: 10px;
+        border-top: 1px solid #eee;
+        width: 100%;
+    }
+}

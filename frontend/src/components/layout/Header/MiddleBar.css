@@ -1,0 +1,139 @@
+/* Premium Middle Bar Wrapper */
+.premium-middle-bar {
+    width: 100%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 10px 0;
+    font-family: inherit;
+}
+
+/* Subtle Link Hover Style */
+.mid-link {
+    color: #555555 !important;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 2px;
+    transition: color 0.2s ease;
+}
+
+.mid-link::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 1.5px;
+    bottom: 0;
+    left: 0;
+    background-color: #007d8a;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+
+.mid-link:hover {
+    color: #007d8a !important;
+}
+
+.mid-link:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* Premium Badges Styling */
+.mid-badge {
+    text-decoration: none !important;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 6px;
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Green Badge */
+.badge-green {
+    background-color: #e6f7f2 !important;
+    color: #00966B !important;
+}
+.badge-green:hover {
+    background-color: #00966B !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(0, 150, 107, 0.2);
+}
+
+/* Live blinking dot inside green badge */
+.live-dot {
+    width: 7px;
+    height: 7px;
+    background-color: #00966B;
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse-dot 1.5s infinite;
+}
+.badge-green:hover .live-dot {
+    background-color: #ffffff;
+}
+
+/* Orange Badge */
+.badge-orange {
+    background-color: #fff0e6 !important;
+    color: #FF6F00 !important;
+}
+.badge-orange:hover {
+    background-color: #FF6F00 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(255, 111, 0, 0.2);
+}
+
+/* Phone Support Section */
+.phone-section {
+    gap: 10px;
+    cursor: pointer;
+}
+
+.phone-icon-box {
+    width: 34px;
+    height: 34px;
+    background-color: #f4f6f8;
+    color: #007d8a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.phone-section:hover .phone-icon-box {
+    background-color: #007d8a;
+    color: #ffffff;
+    transform: rotate(15deg);
+}
+
+.phone-label {
+    font-size: 10px;
+    color: #888888;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.phone-number {
+    font-size: 15px;
+    font-weight: 700;
+    color: #222222;
+    transition: color 0.2s ease;
+}
+
+.phone-section:hover .phone-number {
+    color: #007d8a;
+}
+
+/* Animations */
+@keyframes pulse-dot {
+    0% { transform: scale(0.9); opacity: 1; }
+    50% { transform: scale(1.2); opacity: 0.6; }
+    100% { transform: scale(0.9); opacity: 1; }
+}

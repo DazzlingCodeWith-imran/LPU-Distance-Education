@@ -1,0 +1,315 @@
+:root {
+  --ft-bg-dark: #07191B;       /* Deepest obsidian cyan slate */
+  --ft-bg-panel: #0D2426;      /* Lighter accent card panels */
+  --ft-cyan-glow: #0F3F44;
+  --ft-orange: #FF6B35;
+  --ft-white: #FFFFFF;
+  --ft-text-silver: #A9BFC2;   /* High-contrast neutral silver text */
+  --ft-text-dim: #648286;      /* Secondary micro details text */
+  --ft-border: rgba(255, 255, 255, 0.05);
+  --ft-radius-sm: 8px;
+  --ft-transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.ultra-premium-footer {
+  background-color: var(--ft-bg-dark);
+  color: var(--ft-white);
+  padding: 80px 24px 40px 24px;
+  font-family: 'Inter', -apple-system, sans-serif;
+  border-top: 3px solid var(--ft-orange);
+}
+
+.footer-inner-wrapper {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* =======================================================
+   MAIN LINK MATRIX ROW
+   ======================================================= */
+.footer-main-grid {
+  display: grid;
+  grid-template-columns: 1.2fr repeat(3, 0.9fr) 1.1fr; /* Dynamic asymmetric grid sizing */
+  gap: 40px;
+  padding-bottom: 60px;
+  border-bottom: 1px solid var(--ft-border);
+}
+
+/* Brand Profile Identity Block */
+.footer-brand-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.corporate-logo-placeholder {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.logo-symbol {
+  background-color: var(--ft-orange);
+  color: var(--ft-white);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.logo-text-segment {
+  color: var(--ft-white);
+}
+
+.logo-text-segment .orange-dot {
+  color: var(--ft-orange);
+}
+
+.brand-intel-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ft-text-silver);
+  margin: 20px 0;
+}
+
+.brand-trust-shield {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--ft-border);
+  padding: 8px 14px;
+  border-radius: 30px;
+}
+
+.brand-trust-shield .shield-text {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--ft-text-silver);
+}
+
+/* Link Columns Structural Layout */
+.footer-column-heading {
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--ft-white);
+  margin: 0 0 24px 0;
+  position: relative;
+}
+
+.footer-column-heading::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background-color: var(--ft-orange);
+}
+
+.footer-navigation-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-navigation-links a {
+  color: var(--ft-text-silver);
+  text-decoration: none;
+  font-size: 14px;
+  transition: var(--ft-transition);
+}
+
+.footer-navigation-links a:hover {
+  color: var(--ft-orange);
+  transform: translateX(4px);
+}
+
+/* Contact Module Panel */
+.footer-contact-sheet {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-sheet-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--ft-text-silver);
+  line-height: 1.4;
+}
+
+.contact-svg {
+  width: 16px;
+  height: 16px;
+  color: var(--ft-orange);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contact-deep-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-deep-links a {
+  color: var(--ft-text-silver);
+  text-decoration: none;
+}
+
+.contact-deep-links .phone-accent-link {
+  color: var(--ft-white);
+  font-weight: 600;
+}
+
+/* =======================================================
+   MIDDLE TIER: SEO DIRECTORY MATRICES
+   ======================================================= */
+.footer-seo-directory-wrapper {
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  border-bottom: 1px solid var(--ft-border);
+}
+
+.directory-sub-title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.5px;
+  margin: 0 0 14px 0;
+}
+
+/* Inline Clouds Tag Matrix Layout */
+.directory-flex-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.directory-flex-cloud a {
+  font-size: 12px;
+  color: var(--ft-text-silver);
+  text-decoration: none;
+  background-color: var(--ft-bg-panel);
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  padding: 5px 12px;
+  border-radius: var(--ft-radius-sm);
+  transition: var(--ft-transition);
+}
+
+.directory-flex-cloud a:hover {
+  background-color: var(--ft-orange);
+  color: var(--ft-white);
+  border-color: var(--ft-orange);
+}
+
+/* Micro Dense Links Layout Grid */
+.directory-flex-grid-micro {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px 16px;
+}
+
+.directory-flex-grid-micro a {
+  font-size: 11px;
+  color: var(--ft-text-dim);
+  text-decoration: none;
+  transition: var(--ft-transition);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.directory-flex-grid-micro a:hover {
+  color: var(--ft-orange);
+}
+
+/* =======================================================
+   BOTTOM TIER: STRUCTURAL LEGAL ROW
+   ======================================================= */
+.footer-copyright-row {
+  padding-top: 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.copyright-legal-text {
+  font-size: 13px;
+  color: var(--ft-text-dim);
+  margin: 0;
+}
+
+.legal-policy-links {
+  display: flex;
+  gap: 24px;
+}
+
+.legal-policy-links a {
+  font-size: 13px;
+  color: var(--ft-text-dim);
+  text-decoration: none;
+  transition: var(--ft-transition);
+}
+
+.legal-policy-links a:hover {
+  color: var(--ft-orange);
+}
+
+/* =======================================================
+   RESPONSIVE LAYOUT CONSTRAINTS ENGINE
+   ======================================================= */
+@media (max-width: 1100px) {
+  .footer-main-grid {
+    grid-template-columns: repeat(2, 1fr); /* Splits layout into 2 cols on viewports downscales */
+    gap: 40px;
+  }
+  .footer-brand-column {
+    grid-column: span 2; /* Full width tracking for first section */
+    max-width: 550px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 650px) {
+  .ultra-premium-footer {
+    padding: 60px 16px 30px 16px;
+  }
+  .footer-main-grid {
+    grid-template-columns: 1fr; /* Pure stacking module flow */
+    gap: 32px;
+  }
+  .footer-brand-column {
+    grid-column: span 1;
+  }
+  .footer-copyright-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .legal-policy-links {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+}

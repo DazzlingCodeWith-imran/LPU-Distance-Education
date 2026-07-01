@@ -1,0 +1,207 @@
+/* ====================== PREMIUM HIGHLIGHTS SECTION ====================== */
+.premium-highlights-section {
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+    font-family: inherit;
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Upper Tag */
+.highlights-upper-tag {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ff6f00;
+    background: linear-gradient(90deg, rgba(255, 111, 0, 0.1), rgba(255, 140, 0, 0.08));
+    padding: 6px 18px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 111, 0, 0.2);
+    display: inline-block;
+}
+
+/* Main Title */
+.highlights-main-title {
+    font-size: 38px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+.highlights-main-title span {
+    background: linear-gradient(90deg, #ff6f00, #ff8c00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Heading Accent Line */
+.highlights-heading-line {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff6f00, #ff8c00);
+    border-radius: 4px;
+    margin: 16px 0 40px;
+}
+
+/* ====================== PREMIUM CARDS ====================== */
+.premium-highlight-card {
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 24px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    position: relative;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Image Container */
+.highlight-img-box {
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+    background: #0f172a;
+}
+
+.highlight-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Modern Overlay */
+.card-hover-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, 
+        rgba(0, 0, 0, 0.1) 30%, 
+        rgba(15, 23, 42, 0.45) 85%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* Shine Effect Layer */
+.highlight-img-box::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 40%;
+    height: 200%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.35),
+        transparent
+    );
+    transform: skewX(-25deg);
+    transition: 0.8s ease;
+    opacity: 0;
+}
+
+/* Content Area */
+.highlight-content-body {
+    padding: 26px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background: #ffffff;
+}
+
+.highlight-title {
+    font-size: 18.5px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 10px;
+    line-height: 1.35;
+    transition: color 0.4s ease;
+}
+
+.highlight-desc {
+    font-size: 14.5px;
+    color: #64748b;
+    line-height: 1.65;
+    flex-grow: 1;
+}
+
+/* Bottom Accent Bar */
+.card-bottom-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ff6f00, #ff8c00);
+    transition: width 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* ==================== HOVER EFFECTS ==================== */
+.premium-highlight-card:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 28px 55px -15px rgba(255, 111, 0, 0.16),
+                0 10px 25px rgba(0, 0, 0, 0.08);
+    border-color: rgba(255, 111, 0, 0.22);
+}
+
+.premium-highlight-card:hover .highlight-img {
+    transform: scale(1.09);
+}
+
+.premium-highlight-card:hover .card-hover-overlay {
+    opacity: 1;
+}
+
+.premium-highlight-card:hover .highlight-title {
+    color: #ff6f00;
+}
+
+.premium-highlight-card:hover .card-bottom-bar {
+    width: 100%;
+}
+
+.premium-highlight-card:hover .highlight-img-box::after {
+    left: 250%;
+    opacity: 1;
+}
+
+/* Card Animation on Load */
+@keyframes highlightCardFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.premium-highlight-card {
+    animation: highlightCardFade 0.6s cubic-bezier(0.23, 1, 0.32, 1) backwards;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .premium-highlights-section {
+        padding: 60px 0;
+    }
+    
+    .highlights-main-title {
+        font-size: 28px;
+    }
+    
+    .highlight-img-box {
+        height: 200px;
+    }
+    
+    .premium-highlight-card {
+        max-width: 380px;
+        margin: 0 auto;
+    }
+}

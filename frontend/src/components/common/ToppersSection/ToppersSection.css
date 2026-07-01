@@ -1,0 +1,220 @@
+:root {
+  --theme-dark-cyan: #0A3C40;
+  --theme-orange: #FF6B35;
+  --theme-card-bg: #FFFFFF;
+  --theme-section-bg: #FAFDFD; /* Clean crisp texture background */
+  --theme-text-primary: #1E2E30;
+  --theme-text-muted: #62777A;
+  --premium-curve: 16px;
+  --premium-box-shadow: 0 10px 25px rgba(10, 60, 64, 0.04);
+  --premium-box-shadow-hover: 0 20px 45px rgba(10, 60, 64, 0.1);
+  --layer-transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.premium-toppers-section {
+  background-color: var(--theme-section-bg);
+  padding: 100px 24px;
+  overflow: hidden;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.toppers-container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* Header Section styling */
+.toppers-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.toppers-tagline {
+  color: var(--theme-orange);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.toppers-main-title {
+  color: var(--theme-dark-cyan);
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.toppers-main-title .title-orange {
+  color: var(--theme-orange);
+}
+
+.accent-line {
+  width: 50px;
+  height: 4px;
+  background-color: var(--theme-dark-cyan);
+  margin: 18px auto 0;
+  border-radius: 4px;
+}
+
+/* Responsive Responsive Grid Matrix */
+.toppers-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* Default Desktop layout 6 columns */
+  gap: 24px;
+}
+
+/* Premium Card Blueprint */
+.topper-premium-card {
+  background: var(--theme-card-bg);
+  border-radius: var(--premium-curve);
+  border: 1px solid rgba(10, 60, 64, 0.04);
+  box-shadow: var(--premium-box-shadow);
+  overflow: hidden;
+  transition: var(--layer-transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.topper-premium-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--premium-box-shadow-hover);
+  border-color: rgba(255, 107, 53, 0.15);
+}
+
+/* Avatar Frame Layer */
+.topper-avatar-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1.1; /* Modern sleek rectangular look */
+  overflow: hidden;
+  background-color: #EDF4F5;
+}
+
+.topper-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--layer-transition);
+}
+
+.topper-premium-card:hover .topper-img {
+  transform: scale(1.05);
+}
+
+/* Smooth Dynamic Dark Gradient Mask over image */
+.topper-gradient-shade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent 70%, rgba(10, 60, 64, 0.35));
+}
+
+/* CGPA Badge Micro-design */
+.cgpa-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 107, 53, 0.2);
+  padding: 4px 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(10, 60, 64, 0.06);
+  transition: var(--layer-transition);
+}
+
+.topper-premium-card:hover .cgpa-badge {
+  background: var(--theme-orange);
+  border-color: var(--theme-orange);
+}
+
+.cgpa-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--theme-text-muted);
+  letter-spacing: 0.5px;
+  transition: var(--layer-transition);
+}
+
+.cgpa-value {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--theme-dark-cyan);
+  line-height: 1.1;
+  transition: var(--layer-transition);
+}
+
+.topper-premium-card:hover .cgpa-label { color: rgba(255, 255, 255, 0.8); }
+.topper-premium-card:hover .cgpa-value { color: var(--theme-white); }
+
+/* Details Typography setup */
+.topper-details {
+  padding: 16px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.topper-name {
+  color: var(--theme-dark-cyan);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.topper-academic-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.topper-course {
+  color: var(--theme-text-muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.topper-year {
+  color: var(--theme-orange);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* =======================================================
+   BREAKPOINTS (Responsive Matrix Management)
+   ======================================================= */
+
+/* For Big Screens & Laptops */
+@media (max-width: 1200px) {
+  .toppers-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .toppers-main-title { font-size: 32px; }
+}
+
+/* For Tablets */
+@media (max-width: 900px) {
+  .toppers-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .premium-toppers-section { padding: 70px 16px; }
+}
+
+/* For Mobile Phones */
+@media (max-width: 550px) {
+  .toppers-grid { 
+    grid-template-columns: repeat(2, 1fr); /* Clean 2-column view on mobile */
+    gap: 12px; 
+  }
+  .toppers-main-title { font-size: 26px; }
+  .topper-name { font-size: 13px; }
+  .topper-details { padding: 12px; }
+  .cgpa-badge { top: 8px; right: 8px; padding: 2px 8px; }
+  .cgpa-value { font-size: 12px; }
+}

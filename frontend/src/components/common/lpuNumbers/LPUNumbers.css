@@ -1,0 +1,239 @@
+/*==================================
+      Stats Section
+==================================*/
+
+.ultra-stats-section{
+    background:#f5f7fb;
+    padding:90px 0;
+    position:relative;
+    overflow:hidden;
+}
+
+/* Background Decoration */
+
+.bg-glow-orb-1,
+.bg-glow-orb-2{
+    position:absolute;
+    border-radius:50%;
+    pointer-events:none;
+    z-index:0;
+}
+
+.bg-glow-orb-1{
+    width:320px;
+    height:320px;
+    top:-120px;
+    left:-120px;
+    background:radial-gradient(circle,
+    rgba(255,107,0,.10),
+    transparent 70%);
+}
+
+.bg-glow-orb-2{
+    width:380px;
+    height:380px;
+    bottom:-150px;
+    right:-100px;
+    background:radial-gradient(circle,
+    rgba(255,107,0,.08),
+    transparent 70%);
+}
+
+/*==============================
+       Heading
+==============================*/
+
+.stats-mini-badge{
+    display:inline-block;
+    padding:7px 18px;
+    border-radius:50px;
+    background:#fff4ea;
+    color:#ff6b00;
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    border:1px solid #ffd2b3;
+}
+
+.stats-main-headline{
+    font-size:42px;
+    font-weight:800;
+    color:#1f2937;
+    margin-top:15px;
+}
+
+.stats-indicator-line{
+    width:70px;
+    height:4px;
+    margin:18px auto 0;
+    border-radius:20px;
+    background:#ff6b00;
+}
+
+/*==================================
+        Card
+==================================*/
+
+.ultra-stat-card{
+    position:relative;
+    background:#ffffff;
+    border:1px solid #edf1f5;
+    border-radius:20px;
+    padding:35px 22px;
+    height:100%;
+    overflow:hidden;
+    transition:.35s ease;
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+.ultra-stat-card:hover{
+    transform:translateY(-10px);
+    border-color:#ff6b00;
+    box-shadow:0 18px 45px rgba(0,0,0,.12);
+}
+
+/* Top Orange Border */
+
+.ultra-stat-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:4px;
+    background:#ff6b00;
+    transform:scaleX(0);
+    transition:.35s;
+}
+
+.ultra-stat-card:hover::before{
+    transform:scaleX(1);
+}
+
+/*==================================
+        Icon
+==================================*/
+
+.stat-icon-wrapper{
+    width:64px;
+    height:64px;
+    background:#fff4ea;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#ff6b00;
+    transition:.35s;
+}
+
+.stat-lucide-icon{
+    width:28px;
+    height:28px;
+    transition:.35s;
+}
+
+.ultra-stat-card:hover .stat-icon-wrapper{
+    background:#ff6b00;
+    color:#ffffff;
+    transform:rotate(-5deg) scale(1.05);
+}
+
+.ultra-stat-card:hover .stat-lucide-icon{
+    transform:scale(1.15);
+}
+
+/*==================================
+        Typography
+==================================*/
+
+.stat-counter-number{
+    font-size:34px;
+    font-weight:800;
+    color:#1f2937;
+    margin-top:22px;
+    margin-bottom:8px;
+}
+
+.stat-counter-label{
+    font-size:15px;
+    color:#6b7280;
+    line-height:1.6;
+    margin-bottom:0;
+}
+
+.ultra-stat-card:hover .stat-counter-number{
+    color:#ff6b00;
+}
+
+.ultra-stat-card:hover .stat-counter-label{
+    color:#374151;
+}
+
+/*==================================
+     Bottom Hover Overlay
+==================================*/
+
+.card-hover-border{
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:0;
+    background:linear-gradient(
+    to top,
+    rgba(255,107,0,.06),
+    transparent);
+    transition:.35s;
+    pointer-events:none;
+}
+
+.ultra-stat-card:hover .card-hover-border{
+    height:100%;
+}
+
+/*==================================
+      Responsive
+==================================*/
+
+@media(max-width:991px){
+
+.stats-main-headline{
+    font-size:34px;
+}
+
+.stat-counter-number{
+    font-size:30px;
+}
+
+}
+
+@media(max-width:576px){
+
+.ultra-stats-section{
+    padding:60px 0;
+}
+
+.ultra-stat-card{
+    padding:25px 18px;
+    border-radius:16px;
+}
+
+.stat-icon-wrapper{
+    width:55px;
+    height:55px;
+}
+
+.stat-counter-number{
+    font-size:28px;
+}
+
+.stat-counter-label{
+    font-size:14px;
+}
+
+.stats-main-headline{
+    font-size:28px;
+}
+
+}

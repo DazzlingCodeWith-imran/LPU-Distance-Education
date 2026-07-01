@@ -1,0 +1,244 @@
+/* Premium Minimal White Section Frame Base Canvas */
+.ultra-induction-section {
+    background: linear-gradient(180deg, #f9fbfd 0%, #ffffff 100%);
+    font-family: inherit;
+    padding: 90px 0;
+}
+
+/* Luxury Soft Orange Ambient lighting blur circle behind cards */
+.induction-bg-glow-ring {
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(255, 111, 0, 0.03) 0%, rgba(255, 255, 255, 0) 75%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Pure Theme Orange styled Mini Pill Badge Capsule */
+.induction-mini-badge {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: #ff6f00; /* Main Accent Theme Orange */
+    background: rgba(255, 111, 0, 0.06);
+    padding: 6px 18px;
+    border-radius: 40px;
+    display: inline-block;
+    border: 1px solid rgba(255, 111, 0, 0.12);
+}
+
+/* Corporate Deep Slate Title Typography */
+.induction-main-title {
+    color: #0f172a; 
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.induction-main-title span {
+    color: #ff6f00; /* Elegant Highlight Orange Accent Text */
+}
+
+.induction-lux-line {
+    width: 45px;
+    height: 3.5px;
+    background: linear-gradient(90deg, #ff6f00, #ff9e59);
+    border-radius: 10px;
+    margin-top: 16px;
+    box-shadow: 0 4px 10px rgba(255, 111, 0, 0.2);
+}
+
+/* Centered Max Width Restriction Shell Layout */
+.max-width-matrix {
+    max-width: 920px;
+    width: 100%;
+}
+
+/* Carousel Inner Mechanics Setup */
+.ultra-carousel-wrapper {
+    position: relative;
+    padding: 10px 0;
+}
+
+.carousel-mask-container {
+    overflow: hidden;
+    width: 100%;
+    padding: 20px 0; /* Anti-clipping breathing space allocation for card shadow elevation */
+}
+
+.carousel-moving-track {
+    display: flex;
+    gap: 24px; /* Exact uniform element layouts spacing grid matrix dimensions */
+    will-change: transform;
+}
+
+/* Premium White Cards with High-End Soft Shadow elevations */
+.lux-induction-card {
+    flex: 0 0 48%; /* Dual landscape panel distribution balance structure */
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 25px rgba(15, 23, 42, 0.02), 0 1px 3px rgba(0, 0, 0, 0.01);
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Image Display pod viewport window frame box */
+.induction-image-pod {
+    height: 240px;
+    background: #f1f5f9;
+    position: relative;
+    overflow: hidden;
+}
+
+.induction-core-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Floating overlay glass badge tags pinned inside Image */
+.induction-floating-tag {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ff6f00;
+    background: #ffffff;
+    padding: 5px 14px;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    z-index: 3;
+}
+
+.induction-glass-tint {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.12) 100%);
+    z-index: 2;
+}
+
+/* Premium Typography Details Area panel */
+.induction-details-box {
+    padding: 24px 20px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.induction-card-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #1e293b;
+    line-height: 1.4;
+    margin-bottom: 0;
+    transition: color 0.3s ease;
+}
+
+.induction-lux-indicator {
+    width: 20px;
+    height: 2px;
+    background: #e2e8f0;
+    margin: 12px auto 0 auto;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Top Subtle Orange line highlight layout triggering on hover elements */
+.lux-top-border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0px;
+    background: linear-gradient(90deg, #ff6f00, #ff9e59);
+    transition: height 0.3s ease;
+}
+
+/* ================= THEME INTERACTIVE INTERACTION HOVERS ================= */
+.lux-induction-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(255, 111, 0, 0.2);
+    box-shadow: 0 22px 45px rgba(255, 111, 0, 0.06), 0 5px 15px rgba(0, 0, 0, 0.01);
+}
+
+/* Dynamic Cinematic Image Scale Zoom */
+.lux-induction-card:hover .induction-core-img {
+    transform: scale(1.05);
+}
+
+/* Title text focuses into core corporate brand orange theme color */
+.lux-induction-card:hover .induction-card-title {
+    color: #ff6f00;
+}
+
+.lux-induction-card:hover .induction-lux-indicator {
+    width: 45px;
+    background: #ff6f00;
+}
+
+.lux-induction-card:hover .lux-top-border {
+    height: 3.5px;
+}
+
+/* ================= MODERN CLEAN NAVIGATION BUTTONS ================= */
+.lux-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    color: #1e293b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-left { left: -22px; }
+.btn-right { right: -22px; transform: translateY(-50%) rotate(180deg); } /* Rotates chevron right layout naturally */
+
+.lux-nav-btn:hover:not(.btn-disabled) {
+    background: #ff6f00;
+    border-color: #ff6f00;
+    color: #ffffff;
+    box-shadow: 0 6px 15px rgba(255, 111, 0, 0.3);
+}
+
+.btn-disabled {
+    opacity: 0.15;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.z-2 { z-index: 2; }
+
+@media (max-width: 768px) {
+    .induction-main-title { font-size: 26px; }
+    .lux-induction-card { flex: 0 0 100%; } /* Cards scale full width on mobile viewports */
+    .btn-left { left: 4px; }
+    .btn-right { right: 4px; }
+}

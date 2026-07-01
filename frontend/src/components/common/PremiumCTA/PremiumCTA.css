@@ -1,0 +1,233 @@
+:root {
+  --ultra-cyan-dark: #06282B; /* Deep elegant corporate shade */
+  --ultra-cyan-mid: #0A3C40;
+  --ultra-orange: #FF6B35;
+  --ultra-orange-glow: rgba(255, 107, 53, 0.4);
+  --ultra-white: #FFFFFF;
+  --ultra-radius: 24px;
+  --ultra-transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ultra-cta-section {
+  padding: 80px 24px;
+  background-color: #F8FAFC;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* Main Container with Deep Dark Cyan Gradient Base */
+.ultra-cta-container {
+  max-width: 1640px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, var(--ultra-cyan-dark) 0%, var(--ultra-cyan-mid) 100%);
+  border-radius: var(--ultra-radius);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(6, 40, 43, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Premium Light Effect Mesh */
+.ultra-cta-mesh {
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255, 107, 53, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Responsive Split Layout Matrix */
+.ultra-cta-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr; /* 60% Left text, 40% Right card */
+  align-items: center;
+  padding: 60px 80px;
+  position: relative;
+  z-index: 2;
+  gap: 40px;
+}
+
+/* Left side styling */
+.ultra-cta-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.ultra-cta-badge {
+  background: rgba(255, 107, 53, 0.15);
+  border: 1px solid rgba(255, 107, 53, 0.3);
+  color: var(--ultra-orange);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 6px 14px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.ultra-cta-title {
+  color: var(--ultra-white);
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin: 0 0 16px 0;
+}
+
+.ultra-cta-title .text-glow {
+  color: var(--ultra-orange);
+  text-shadow: 0 0 30px rgba(255, 107, 53, 0.2);
+}
+
+.ultra-cta-description {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 28px 0;
+  max-width: 520px;
+}
+
+.ultra-cta-trust-tags {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.trust-tag {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Right Side: Glassmorphism Card Effect */
+.ultra-cta-action-zone {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.premium-action-card {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 32px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 340px;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+/* Live Counselor Indicator */
+.pulse-indicator-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  padding: 4px 12px;
+  border-radius: 30px;
+  margin-bottom: 16px;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #22C55E;
+  border-radius: 50%;
+  display: inline-block;
+  animation: pulseEffect 2s infinite ease-in-out;
+}
+
+.pulse-text {
+  font-size: 11px;
+  font-weight: 600;
+  color: #4ADE80;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.action-card-text {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 13px;
+  margin: 0 0 24px 0;
+}
+
+/* The Ultra Premium Action Button */
+.ultra-premium-btn {
+  width: 100%;
+  background: var(--ultra-orange);
+  color: var(--ultra-white);
+  border: none;
+  padding: 16px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 10px 25px var(--ultra-orange-glow);
+  transition: var(--ultra-transition);
+}
+
+.ultra-premium-btn:hover {
+  background: #E0531F;
+  box-shadow: 0 15px 35px rgba(224, 83, 31, 0.5);
+  transform: translateY(-2px);
+}
+
+/* CSS Animations */
+@keyframes pulseEffect {
+  0% { transform: scale(0.9); opacity: 0.6; }
+  50% { transform: scale(1.1); opacity: 1; box-shadow: 0 0 10px rgba(34, 197, 94, 0.5); }
+  100% { transform: scale(0.9); opacity: 0.6; }
+}
+
+/* =======================================================
+   RESPONSIVE MATRIX BREAKPOINTS
+   ======================================================= */
+
+/* For Small Laptops / Tablets */
+@media (max-width: 992px) {
+  .ultra-cta-layout {
+    padding: 50px;
+    grid-template-columns: 1fr; /* Single column flow */
+    gap: 32px;
+  }
+  .ultra-cta-content {
+    align-items: center;
+    text-align: center;
+  }
+  .ultra-cta-action-zone {
+    justify-content: center;
+    width: 100%;
+  }
+  .premium-action-card {
+    max-width: 100%; /* Spans fully across container bounds */
+  }
+}
+
+/* For Mobile Phones */
+@media (max-width: 576px) {
+  .ultra-cta-section {
+    padding: 40px 16px;
+  }
+  .ultra-cta-layout {
+    padding: 40px 20px;
+  }
+  .ultra-cta-title {
+    font-size: 28px;
+  }
+  .ultra-cta-description {
+    font-size: 14px;
+  }
+  .ultra-cta-trust-tags {
+    justify-content: center;
+    gap: 12px;
+  }
+}

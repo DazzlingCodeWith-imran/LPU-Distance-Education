@@ -1,0 +1,242 @@
+/* ===========================
+   Awards Section
+=========================== */
+.ultra-awards-section{
+    background:#f5f7fb;
+    padding:90px 0;
+    position:relative;
+    overflow:hidden;
+}
+
+/* Background Decoration */
+.awards-bg-blur{
+    position:absolute;
+    width:500px;
+    height:500px;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle,rgba(255,119,0,.08),transparent 70%);
+    pointer-events:none;
+    z-index:0;
+}
+
+/* Mini Tag */
+.awards-mini-tag{
+    display:inline-block;
+    padding:7px 18px;
+    border-radius:40px;
+    background:#fff4ea;
+    color:#ff6b00;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    border:1px solid #ffd3b0;
+}
+
+/* Heading */
+.awards-main-title{
+    font-size:42px;
+    font-weight:800;
+    color:#1f2937;
+    margin-top:15px;
+}
+
+.awards-lux-line{
+    width:70px;
+    height:4px;
+    background:#ff6b00;
+    margin:18px auto 0;
+    border-radius:20px;
+}
+
+/* ===========================
+   Carousel
+=========================== */
+
+.ultra-carousel-wrapper{
+    position:relative;
+}
+
+.carousel-mask-container{
+    overflow:hidden;
+    padding:30px 0;
+}
+
+.carousel-moving-track{
+    display:flex;
+    gap:24px;
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.lux-award-card{
+    flex:0 0 285px;
+    background:#ffffff;
+    border-radius:18px;
+    overflow:hidden;
+    border:1px solid #edf0f5;
+    transition:.35s;
+    position:relative;
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+.lux-award-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+    border-color:#ff6b00;
+}
+
+/* Top Orange Line */
+
+.lux-top-border{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:4px;
+    background:#ff6b00;
+    transform:scaleX(0);
+    transition:.35s;
+}
+
+.lux-award-card:hover .lux-top-border{
+    transform:scaleX(1);
+}
+
+/* Image */
+
+.award-logo-frame{
+    height:170px;
+    background:#ffffff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-bottom:1px solid #eef2f6;
+}
+
+.award-logo-img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    padding:20px;
+    transition:.35s;
+}
+
+.lux-award-card:hover .award-logo-img{
+    transform:scale(1.05);
+}
+
+/* Text */
+
+.award-details-box{
+    padding:22px;
+    text-align:center;
+}
+
+.award-card-title{
+    font-size:22px;
+    font-weight:700;
+    color:#1f2937;
+    line-height:1.4;
+    margin-bottom:10px;
+}
+
+.award-card-desc{
+    font-size:15px;
+    color:#6b7280;
+    line-height:1.6;
+}
+
+.lux-award-card:hover .award-card-title{
+    color:#ff6b00;
+}
+
+/* Shimmer */
+
+.premium-shimmer-layer{
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:50%;
+    height:100%;
+    background:linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,.55),
+    transparent);
+    transform:skewX(-20deg);
+}
+
+.lux-award-card:hover .premium-shimmer-layer{
+    animation:shine .8s linear;
+}
+
+@keyframes shine{
+    100%{
+        left:150%;
+    }
+}
+
+/* ===========================
+   Navigation Buttons
+=========================== */
+
+.lux-nav-btn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    border:none;
+    background:#ffffff;
+    color:#444;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 5px 18px rgba(0,0,0,.12);
+    z-index:20;
+}
+
+.btn-left{
+    left:-22px;
+}
+
+.btn-right{
+    right:-22px;
+}
+
+.lux-nav-btn:hover{
+    background:#ff6b00;
+    color:#fff;
+}
+
+.btn-disabled{
+    opacity:.35;
+    pointer-events:none;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.awards-main-title{
+    font-size:30px;
+}
+
+.lux-award-card{
+    flex:0 0 250px;
+}
+
+.btn-left{
+    left:8px;
+}
+
+.btn-right{
+    right:8px;
+}
+
+}

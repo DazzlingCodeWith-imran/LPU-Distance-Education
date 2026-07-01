@@ -1,0 +1,113 @@
+/* Section Background & Layout */
+.premium-about-section {
+    background: linear-gradient(180deg, #a6dfeb 0%, #f7eeee 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Mini Upper Subtitle */
+.section-subtitle {
+    font-size: 12px;
+    font-weight: 700;
+    color: #007d8a;
+    letter-spacing: 2px;
+    background: rgba(197, 225, 228, 0.06);
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+/* Main Heading */
+.section-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1e293b;
+    letter-spacing: -0.5px;
+}
+
+.section-title span {
+    color: #FF6F00; /* Punjab highlight orange touch */
+}
+
+/* Elegant Underline Accent */
+.title-divider {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #007d8a, #FF6F00);
+    border-radius: 2px;
+}
+
+/* Balanced Text Style */
+.section-description {
+    max-width: 850px;
+    font-size: 16.5px;
+    line-height: 1.8;
+    color: #475569;
+    font-weight: 400;
+}
+
+.section-description strong {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+/* Modern Pill-Shaped Feature Badges */
+.section-badges {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.badge-item {
+    background: #ffffff;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 18px;
+    border-radius: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.badge-item i {
+    color: #007d8a;
+    font-size: 15px;
+}
+
+/* Hover over chips */
+.badge-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 125, 138, 0.1);
+    border-color: rgba(0, 125, 138, 0.2);
+}
+
+/* Special Highlight Chip */
+.badge-item.highlight {
+    background: #fff0e6;
+    color: #FF6F00;
+    border-color: rgba(255, 111, 0, 0.15);
+}
+.badge-item.highlight i {
+    color: #FF6F00;
+}
+.badge-item.highlight:hover {
+    box-shadow: 0 6px 15px rgba(255, 111, 0, 0.15);
+    border-color: rgba(255, 111, 0, 0.3);
+}
+
+/* Mobile Tweaks */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 28px;
+    }
+    .section-description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+    .badge-item {
+        font-size: 13px;
+        padding: 6px 14px;
+    }
+}

@@ -1,0 +1,230 @@
+:root {
+  --fame-dark-cyan: #0A3C40;
+  --fame-orange: #FF6B35;
+  --fame-white: #FFFFFF;
+  --fame-bg: #F8FAFC;
+  --fame-text-main: #1E293B;
+  --fame-text-muted: #64748B;
+  --fame-shadow: 0 12px 30px rgba(10, 60, 64, 0.06);
+  --fame-shadow-hover: 0 20px 40px rgba(10, 60, 64, 0.12);
+  --fame-radius: 20px;
+  --fame-transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.fame-section {
+  background-color: var(--fame-bg);
+  padding: 80px 0;
+  overflow: hidden;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.fame-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+  position: relative;
+}
+
+/* Header UI Style */
+.fame-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.fame-subtitle {
+  color: var(--fame-orange);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.fame-title {
+  color: var(--fame-dark-cyan);
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.fame-title .highlight {
+  color: var(--fame-orange);
+}
+
+.title-bar {
+  width: 60px;
+  height: 4px;
+  background-color: var(--fame-dark-cyan);
+  margin: 16px auto 0;
+  border-radius: 2px;
+}
+
+/* Carousel Mechanics */
+.fame-carousel-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.fame-track {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 20px 8px 40px 8px;
+  scrollbar-width: none; /* Firefox */
+}
+
+.fame-track::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Premium Alumni Card */
+.alumni-card {
+  flex: 0 0 260px; /* Thoda wide card readability ke liye */
+  background: var(--fame-white);
+  border-radius: var(--fame-radius);
+  overflow: hidden;
+  box-shadow: var(--fame-shadow);
+  border: 1px solid rgba(10, 60, 64, 0.03);
+  transition: var(--fame-transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.alumni-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--fame-shadow-hover);
+  border-color: rgba(255, 107, 53, 0.2);
+}
+
+/* Image Premium Layer */
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  background-color: #E2E8F0;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: var(--fame-transition);
+}
+
+.alumni-card:hover .image-container img {
+  transform: scale(1.06);
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent 60%, rgba(10, 60, 64, 0.4));
+  opacity: 0;
+  transition: var(--fame-transition);
+}
+
+.alumni-card:hover .image-overlay {
+  opacity: 1;
+}
+
+/* Year/Batch Tag over Image */
+.degree-tag {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: rgba(255, 107, 53, 0.9);
+  backdrop-filter: blur(4px);
+  color: var(--fame-white);
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Text Content styling */
+.info-container {
+  padding: 20px 18px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.alumni-name {
+  color: var(--fame-dark-cyan);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.alumni-degree {
+  color: var(--fame-orange);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.alumni-desc {
+  color: var(--fame-text-muted);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Navigation Buttons (Floating Premium Arrow controls) */
+.nav-btn {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--fame-white);
+  border: none;
+  box-shadow: 0 8px 20px rgba(10, 60, 64, 0.1);
+  color: var(--fame-dark-cyan);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: var(--fame-transition);
+}
+
+.nav-btn svg {
+  width: 20px;
+  height: 20px;
+  transition: var(--fame-transition);
+}
+
+.nav-btn:hover {
+  background: var(--fame-orange);
+  color: var(--fame-white);
+  box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+}
+
+.nav-btn.prev { left: -10px; }
+.nav-btn.next { right: -10px; }
+
+.nav-btn.prev:hover svg { transform: translateX(-2px); }
+.nav-btn.next:hover svg { transform: translateX(2px); }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .fame-section { padding: 50px 0; }
+  .fame-title { font-size: 26px; }
+  .alumni-card { flex: 0 0 230px; }
+  .image-container { height: 210px; }
+  .nav-btn { display: none; } /* Mobile par directly fingers se scroll swipe dynamic aur easy hota hai */
+  .fame-track { padding-bottom: 20px; }
+}

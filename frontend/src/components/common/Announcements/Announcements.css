@@ -1,0 +1,172 @@
+/* Main Section Utility */
+.premium-announcements-section {
+    background-color: #ffffff;
+    font-family: inherit;
+}
+
+/* Header Megaphone Icon Box */
+.icon-box-orange {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(255, 111, 0, 0.07);
+    border: 1px solid rgba(255, 111, 0, 0.15);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Premium Typography Heading */
+.announcement-main-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1e293b;
+    letter-spacing: -0.5px;
+}
+.announcement-main-title span {
+    color: #ff6f00;
+}
+
+/* Premium Glassmorphic Notice Board Container */
+.announcement-board-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 24px;
+    padding: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+}
+
+/* Fixed Height Scroll Container */
+.announcement-list-container {
+    max-height: 380px;
+    overflow-y: auto;
+    padding-right: 8px;
+}
+
+/* Sleek Premium Row Item Styling */
+.announcement-row-item {
+    position: relative;
+    padding: 16px 20px;
+    margin-bottom: 8px;
+    border-radius: 16px;
+    background-color: transparent;
+    border: 1px solid transparent;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* The Left Border Glow Line Effect on Hover */
+.announcement-row-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 15%;
+    height: 70%;
+    width: 3.5px;
+    background-color: #ff6f00;
+    border-radius: 0 4px 4px 0;
+    transform: scaleY(0);
+    transition: transform 0.25s ease;
+}
+
+/* Hover States */
+.announcement-row-item:hover {
+    background-color: rgba(255, 111, 0, 0.03);
+    border-color: rgba(255, 111, 0, 0.06);
+    transform: translateX(4px);
+}
+
+.announcement-row-item:hover::before {
+    transform: scaleY(1);
+}
+
+/* Layout inside rows */
+.notice-content-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.notice-text {
+    font-size: 15.5px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.notice-text strong {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+/* Orange text focus highlight */
+.orange-text-glow {
+    color: #ff6f00;
+    font-weight: 600;
+    margin-left: 4px;
+}
+
+/* Minimal Premium Capsule Badge */
+.premium-mini-badge {
+    font-size: 11px;
+    font-weight: 700;
+    color: #ff6f00;
+    background-color: rgba(255, 111, 0, 0.1);
+    padding: 3px 10px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+}
+
+/* Custom Sleek Orange Scrollbar */
+.custom-scroll-premium::-webkit-scrollbar {
+    width: 5px;
+}
+.custom-scroll-premium::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scroll-premium::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+.announcement-board-card:hover .custom-scroll-premium::-webkit-scrollbar-thumb {
+    background: rgba(255, 111, 0, 0.3);
+}
+
+/* Premium Transparent View All Button */
+.premium-view-all-btn {
+    background: transparent !important;
+    color: #ff6f00 !important;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 12px 32px !important;
+    border-radius: 16px !important;
+    border: 2px solid #ff6f00 !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease !important;
+}
+
+.premium-view-all-btn svg {
+    transition: transform 0.3s ease;
+}
+
+.premium-view-all-btn:hover {
+    background: #ff6f00 !important;
+    color: #ffffff !important;
+    box-shadow: 0 10px 24px rgba(255, 111, 0, 0.25) !important;
+}
+
+.premium-view-all-btn:hover svg {
+    transform: channels;
+    transform: translateX(4px);
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+    .announcement-main-title { font-size: 23px; }
+    .notice-text { font-size: 14px; }
+    .announcement-row-item { padding: 12px 14px; }
+    .premium-view-all-btn { width: 100%; justify-content: center; }
+}

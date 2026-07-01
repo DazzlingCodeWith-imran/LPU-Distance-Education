@@ -1,0 +1,273 @@
+/* ====================== PREMIUM PROGRAMS SECTION ====================== */
+.premium-programs-section {
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+    font-family: inherit;
+    padding: 60px 0;
+}
+
+/* Upper Tag */
+.programs-upper-tag {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ff6f00;
+    background: linear-gradient(90deg, rgba(255, 111, 0, 0.1), rgba(255, 140, 0, 0.08));
+    padding: 6px 18px;
+    border-radius: 50px;
+    display: inline-block;
+    border: 1px solid rgba(255, 111, 0, 0.2);
+}
+
+/* Main Title */
+.programs-main-title {
+    font-size: 38px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+.programs-main-title span {
+    background: linear-gradient(90deg, #ff6f00, #ff8c00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.programs-subtitle {
+    max-width: 680px;
+    font-size: 16px;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* Filter Pills */
+.programs-filter-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    padding: 10px;
+    border-radius: 60px;
+    width: max-content;
+    margin: 40px auto;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.filter-pill-btn {
+    background: transparent;
+    border: none;
+    color: #475569;
+    font-size: 14.5px;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 50px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.filter-pill-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #ff6f00, #ff8c00);
+    opacity: 0;
+    transition: opacity 0.4s;
+    z-index: -1;
+}
+
+.filter-pill-btn:hover {
+    color: white;
+    transform: translateY(-2px);
+}
+
+.filter-pill-btn:hover::before {
+    opacity: 1;
+}
+
+.active-pill {
+    background: linear-gradient(90deg, #ff6f00, #ff8c00) !important;
+    color: #ffffff !important;
+    box-shadow: 0 10px 25px rgba(255, 111, 0, 0.3) !important;
+}
+
+/* ====================== PREMIUM CARDS ====================== */
+.premium-program-card {
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 24px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    position: relative;
+}
+
+/* Card Image */
+.card-image-box {
+    height: 180px;
+    position: relative;
+    overflow: hidden;
+    background: #f1f5f9;
+}
+
+.program-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Image Overlay on Hover */
+.card-image-box::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(15, 23, 42, 0.4));
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.premium-program-card:hover .card-image-box::after {
+    opacity: 1;
+}
+
+.premium-program-card:hover .program-card-img {
+    transform: scale(1.08);
+}
+
+/* Badge */
+.spec-badge-overlay {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    color: #ff6f00;
+    font-weight: 700;
+    font-size: 11.5px;
+    padding: 5px 14px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+}
+
+/* Card Content */
+.program-card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.program-code {
+    font-size: 21px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.program-fullname {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* Meta Grid */
+.program-meta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    padding-top: 18px;
+    margin-bottom: 24px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13.5px;
+    color: #475569;
+}
+
+/* Apply Button */
+.premium-card-apply-btn {
+    background: rgba(255, 111, 0, 0.08) !important;
+    color: #ff6f00 !important;
+    border: 1px solid rgba(255, 111, 0, 0.25) !important;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 20px !important;
+    border-radius: 16px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1) !important;
+    margin-top: auto;
+}
+
+.premium-card-apply-btn:hover {
+    background: linear-gradient(90deg, #ff6f00, #ff8c00) !important;
+    color: #ffffff !important;
+    border-color: #ff6f00 !important;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(255, 111, 0, 0.35) !important;
+}
+
+/* Arrow Animation */
+.arrow-svg {
+    transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.premium-program-card:hover .arrow-svg {
+    transform: translateX(6px);
+}
+
+/* Main Hover Lift + Glow */
+.premium-program-card:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 25px 50px -12px rgba(255, 111, 0, 0.15), 
+                0 10px 30px rgba(0, 0, 0, 0.08);
+    border-color: rgba(255, 111, 0, 0.25);
+}
+
+/* Card Fade Animation */
+@keyframes cardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.program-fade-in-animation {
+    animation: cardFadeIn 0.5s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .programs-main-title { font-size: 28px; }
+    .programs-filter-wrapper { 
+        width: 100%; 
+        padding: 8px; 
+        border-radius: 30px; 
+    }
+    .filter-pill-btn { padding: 12px 20px; }
+    .card-image-box { height: 160px; }
+}

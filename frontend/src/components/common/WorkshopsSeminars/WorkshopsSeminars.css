@@ -1,0 +1,238 @@
+/* Clean Luxury Crisp Off-White Base Canvas */
+.ultra-workshops-section {
+    background: linear-gradient(180deg, #ffffff 0%, #f9fbfd 100%);
+    font-family: inherit;
+    padding: 90px 0;
+}
+
+/* Beautiful Soft Orange Radial Ambient Glow behind the grid */
+.workshops-bg-glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(255, 111, 0, 0.03) 0%, rgba(255, 255, 255, 0) 75%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Theme Orange Styled Mini Pill Tag */
+.workshops-mini-tag {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: #ff6f00; /* Pure Brand Orange */
+    background: rgba(255, 111, 0, 0.06);
+    padding: 6px 18px;
+    border-radius: 40px;
+    display: inline-block;
+    border: 1px solid rgba(255, 111, 0, 0.12);
+}
+
+/* Elegant Slate Headings */
+.workshops-main-title {
+    color: #0f172a; /* Deep Corporate Slate */
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.workshops-main-title span {
+    color: #ff6f00; /* Theme Accent Orange Highlight */
+}
+
+.workshops-lux-line {
+    width: 45px;
+    height: 3.5px;
+    background: linear-gradient(90deg, #ff6f00, #ff9e59);
+    border-radius: 10px;
+    margin-top: 16px;
+    box-shadow: 0 4px 10px rgba(255, 111, 0, 0.2);
+}
+
+/* Carousel Control Setup Framework */
+.ultra-carousel-wrapper {
+    position: relative;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.carousel-mask-container {
+    overflow: hidden;
+    width: 100%;
+    padding: 25px 0; /* Breathing space room for high shadow card lift */
+}
+
+.carousel-moving-track {
+    display: flex;
+    gap: 20px; /* Uniform exact item layouts spacing grid */
+    will-change: transform;
+}
+
+/* Premium White Cards with Soft Luxury Edge Shadow elevations */
+.lux-seminar-card {
+    flex: 0 0 320px;
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 25px rgba(15, 23, 42, 0.02), 0 1px 3px rgba(0, 0, 0, 0.01);
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Image Showcase Window Frame */
+.seminar-image-frame {
+    height: 200px;
+    background: #f1f5f9;
+    position: relative;
+    overflow: hidden;
+}
+
+.seminar-core-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Floating Clean Category Badge inside Image */
+.seminar-floating-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ff6f00;
+    background: #ffffff;
+    padding: 4px 12px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    z-index: 3;
+}
+
+.seminar-lens-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.15) 100%);
+    z-index: 2;
+}
+
+/* Premium Typography Information area */
+.seminar-details-box {
+    padding: 24px 20px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.seminar-card-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    line-height: 1.4;
+    margin-bottom: 0;
+    transition: color 0.3s ease;
+}
+
+.seminar-micro-divider {
+    width: 25px;
+    height: 2px;
+    background: #e2e8f0;
+    margin-top: 12px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Top Subtle Orange line highlight triggering on card hover */
+.lux-top-border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0px;
+    background: linear-gradient(90deg, #ff6f00, #ff9e59);
+    transition: height 0.3s ease;
+}
+
+/* ================= THEME INTERACTIVE INTERACTION HOVERS ================= */
+.lux-seminar-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(255, 111, 0, 0.2);
+    box-shadow: 0 20px 40px rgba(255, 111, 0, 0.06), 0 5px 15px rgba(0, 0, 0, 0.01);
+}
+
+/* Cinematic Image Scale zoom */
+.lux-seminar-card:hover .seminar-core-img {
+    transform: scale(1.05);
+}
+
+/* Text elements updates to focal core orange */
+.lux-seminar-card:hover .seminar-card-title {
+    color: #ff6f00;
+}
+
+.lux-seminar-card:hover .seminar-micro-divider {
+    width: 45px;
+    background: #ff6f00;
+}
+
+.lux-seminar-card:hover .lux-top-border {
+    height: 3.5px;
+}
+
+/* ================= MODERN CLEAN NAVIGATION BUTTONS ================= */
+.lux-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    color: #1e293b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-left { left: -22px; }
+.btn-right { right: -22px; transform: translateY(-50%) rotate(180deg); } /* Inverts the Chevron to look Right naturally if shared */
+
+.lux-nav-btn:hover:not(.btn-disabled) {
+    background: #ff6f00;
+    border-color: #ff6f00;
+    color: #ffffff;
+    box-shadow: 0 6px 15px rgba(255, 111, 0, 0.3);
+}
+
+.btn-disabled {
+    opacity: 0.15;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.z-2 { z-index: 2; }
+
+@media (max-width: 768px) {
+    .workshops-main-title { font-size: 26px; }
+    .btn-left { left: 2px; }
+    .btn-right { right: 2px; }
+}

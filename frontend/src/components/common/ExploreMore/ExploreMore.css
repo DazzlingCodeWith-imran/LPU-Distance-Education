@@ -1,0 +1,226 @@
+:root {
+  --explore-dark-cyan: #0A3C40;
+  --explore-orange: #FF6B35;
+  --explore-white: #FFFFFF;
+  --explore-bg: #F8FAFB; /* Ultra clean aesthetic background */
+  --explore-card-bg: #FFFFFF;
+  --explore-text-main: #0F2224;
+  --explore-text-muted: #536E70;
+  --explore-radius: 22px;
+  --explore-transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --explore-shadow: 0 10px 30px rgba(10, 60, 64, 0.04);
+  --explore-shadow-hover: 0 25px 50px rgba(10, 60, 64, 0.09);
+}
+
+.ultra-explore-section {
+  background-color: var(--explore-bg);
+  padding: 100px 24px;
+  font-family: 'Inter', -apple-system, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.explore-container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* Header UI Elements */
+.explore-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.explore-tagline {
+  color: var(--explore-orange);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.explore-main-title {
+  color: var(--explore-dark-cyan);
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.explore-main-title .title-highlight {
+  color: var(--explore-orange);
+}
+
+.explore-accent-bar {
+  width: 50px;
+  height: 4px;
+  background-color: var(--explore-dark-cyan);
+  margin: 18px auto 0;
+  border-radius: 2px;
+}
+
+/* Responsive Structural Matrix Grid */
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Ultra Premium Navigation Card */
+.explore-premium-card {
+  background: var(--explore-card-bg);
+  border: 1px solid rgba(10, 60, 64, 0.05);
+  border-radius: var(--explore-radius);
+  padding: 40px 32px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--explore-shadow);
+  transition: var(--explore-transition);
+}
+
+/* Hover Physics for Premium Card */
+.explore-premium-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--explore-shadow-hover);
+  border-color: rgba(255, 107, 53, 0.2);
+}
+
+/* Glow Accent Shape Inside Card */
+.card-bg-glow-shape {
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, rgba(255, 107, 53, 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  transition: var(--explore-transition);
+}
+
+.explore-premium-card:hover .card-bg-glow-shape {
+  background: radial-gradient(circle, rgba(10, 60, 64, 0.12) 0%, transparent 70%);
+  transform: scale(1.8);
+}
+
+/* Icon Container Box */
+.explore-icon-box {
+  width: 56px;
+  height: 56px;
+  background-color: rgba(10, 60, 64, 0.05);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  transition: var(--explore-transition);
+}
+
+.icon-graphic {
+  font-size: 24px;
+}
+
+.explore-premium-card:hover .explore-icon-box {
+  background-color: var(--explore-orange);
+  transform: scale(1.05);
+}
+
+/* Typography Body Area */
+.explore-card-body {
+  flex-grow: 1;
+  margin-bottom: 28px;
+}
+
+.explore-card-title {
+  color: var(--explore-text-main);
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  transition: var(--explore-transition);
+}
+
+.explore-premium-card:hover .explore-card-title {
+  color: var(--explore-dark-cyan);
+}
+
+.explore-card-desc {
+  color: var(--explore-text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Micro-interactive Footer View link */
+.explore-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.explore-cta-text {
+  color: var(--explore-dark-cyan);
+  font-size: 14px;
+  font-weight: 700;
+  transition: var(--explore-transition);
+}
+
+.explore-premium-card:hover .explore-cta-text {
+  color: var(--explore-orange);
+}
+
+/* Modern Rounded Arrow Circle System */
+.arrow-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(10, 60, 64, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--explore-dark-cyan);
+  transition: var(--explore-transition);
+}
+
+.arrow-circle svg {
+  width: 14px;
+  height: 14px;
+  transition: var(--explore-transition);
+}
+
+.explore-premium-card:hover .arrow-circle {
+  background-color: var(--explore-orange);
+  color: var(--explore-white);
+  transform: translateX(6px);
+}
+
+/* =======================================================
+   RESPONSIVE DESIGN SYSTEM BREAKPOINTS
+   ======================================================= */
+
+/* Small Laptops & Tablets (Landscape) */
+@media (max-width: 992px) {
+  .explore-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 Column layout */
+    gap: 24px;
+  }
+}
+
+/* Small Tablets & Mobile Phones */
+@media (max-width: 650px) {
+  .ultra-explore-section {
+    padding: 60px 16px;
+  }
+  .explore-main-title {
+    font-size: 28px;
+  }
+  .explore-grid {
+    grid-template-columns: 1fr; /* Single Clean Card Stack */
+    gap: 20px;
+  }
+  .explore-premium-card {
+    padding: 32px 24px;
+  }
+}
